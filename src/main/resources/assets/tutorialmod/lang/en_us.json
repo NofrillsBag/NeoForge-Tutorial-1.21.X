@@ -1,0 +1,97 @@
+{
+  "item.tutorialmod.bismuth": "Bismuth",
+  "item.tutorialmod.raw_bismuth": "Raw Bismuth",
+  "item.tutorialmod.chisel": "Chisel",
+  "item.tutorialmod.bismuth_beetroot": "Bismuth Beetroot",
+  "item.tutorialmod.frostfire_ice": "Frostfire Ice",
+  "item.tutorialmod.starlight_ashes": "Starlight Ashes",
+  "item.tutorialmod.bismuth_sword": "Bismuth Sword",
+  "item.tutorialmod.bismuth_pickaxe": "Bismuth Pickaxe",
+  "item.tutorialmod.bismuth_shovel": "Bismuth Shovel",
+  "item.tutorialmod.bismuth_axe": "Bismuth Axe",
+  "item.tutorialmod.bismuth_hoe": "Bismuth Hoe",
+  "item.tutorialmod.bismuth_bow": "Bismuth Bow",
+  "item.tutorialmod.bismuth_hammer": "Bismuth Hammer",
+
+  "item.tutorialmod.bismuth_helmet": "Bismuth Helmet",
+  "item.tutorialmod.bismuth_chestplate": "Bismuth Chestplate",
+  "item.tutorialmod.bismuth_leggings": "Bismuth Leggings",
+  "item.tutorialmod.bismuth_boots": "Bismuth Boots",
+  "item.tutorialmod.bismuth_horse_armor": "Bismuth Horse Armor",
+  "item.tutorialmod.bag_armor_trim_smithing_template": "Bag Template",
+
+  "item.tutorialmod.topaz": "Topaz",
+  "item.tutorialmod.topaz_sword": "Topaz Sword",
+  "item.tutorialmod.topaz_pickaxe": "Topaz Pickaxe",
+  "item.tutorialmod.topaz_shovel": "Topaz Shovel",
+  "item.tutorialmod.topaz_axe": "Topaz Axe",
+  "item.tutorialmod.topaz_hoe": "Topaz Hoe",
+  "item.tutorialmod.topaz_bow": "Topaz Bow",
+
+  "item.tutorialmod.topaz_helmet": "Topaz Helmet",
+  "item.tutorialmod.topaz_chestplate": "Topaz Chestplate",
+  "item.tutorialmod.topaz_leggings": "Topaz Leggings",
+  "item.tutorialmod.topaz_boots": "Topaz Boots",
+  "item.tutorialmod.radish_seeds": "Bismuth Beetroot Seeds",
+  "block.tutorialmod.radish_crop": "Bismuth Beetroot Seeds",
+  "item.tutorialmod.goji_berries": "Goji Berry",
+
+
+  "block.tutorialmod.topaz_block": "Block of Topaz",
+  "block.tutorialmod.topaz_ore": "Topaz Ore",
+  "block.tutorialmod.topaz_deepslate_ore": "Bismuth Topaz Ore",
+
+
+
+  "block.tutorialmod.bismuth_block": "Block of Bismuth",
+  "block.tutorialmod.bismuth_ore": "Bismuth Ore",
+  "block.tutorialmod.bismuth_deepslate_ore": "Bismuth Deepslate Ore",
+  "block.tutorialmod.magic_block": "Magic Block",
+  "block.tutorialmod.bismuth_stairs": "Bismuth Stairs",
+  "block.tutorialmod.bismuth_slab": "Bismuth Slab",
+
+  "block.tutorialmod.bismuth_button": "Bismuth Button",
+  "block.tutorialmod.bismuth_pressure_plate": "Bismuth Pressure Plate",
+
+  "block.tutorialmod.bismuth_fence": "Bismuth Fence",
+  "block.tutorialmod.bismuth_fence_gate": "Bismuth Fence Gate",
+  "block.tutorialmod.bismuth_wall": "Bismuth Wall",
+
+  "block.tutorialmod.bismuth_door": "Bismuth Door",
+  "block.tutorialmod.bismuth_trapdoor": "Bismuth Trapdoor",
+
+  "block.tutorialmod.bismuth_lamp": "Bismuth Lamp",
+  "block.tutorialmod.goji_berry_block": "Goji Berries",
+
+
+  "creativetab.tutorialmod.bismuth_items": "Bismuth Items",
+  "creativetab.tutorialmod.bismuth_blocks": "Bismuth Blocks",
+
+  "creativetab.tutorialmod.bismuth_tab": "Bismuth",
+  "creativetab.tutorialmod.topaz_tab": "Topaz",
+
+  "tooltip.tutorialmod.magic_block.tooltip": "This Block is very §9MAGICAL§r",
+  "tooltip.tutorialmod.chisel.shift_down": "This Item can chisel Blocks into Bricks",
+  "tooltip.tutorialmod.chisel": "Press §eShift§r for more Information",
+
+  "trim_pattern.tutorialmod.bag": "Bag Armor Trim",
+  "trim_material.tutorialmod.bismuth": "Bismuth Material",
+
+  "item.tutorialmod.bar_brawl_music_disc": "Bar Brawl Music Disc",
+  "item.tutorialmod.bar_brawl_music_disc.desc": "Bryan Tech - Bar Brawl (CC0)",
+
+  "effect.tutorialmod.slimey": "Slimey",
+  "item.minecraft.potion.effect.slimey_potion": "Slimey Potion",
+  "item.minecraft.splash_potion.effect.slimey_potion": "Slimey Splash Potion",
+  "item.minecraft.lingering_potion.effect.slimey_potion": "Slimey Lingering Potion",
+
+  "painting.tutorialmod.world.title": "World",
+  "painting.tutorialmod.world.author": "NanoAttack",
+  "painting.tutorialmod.shrimp.title": "Shrimp",
+  "painting.tutorialmod.shrimp.author": "NanoAttack",
+  "painting.tutorialmod.saw_them.title": "Saw Them",
+  "painting.tutorialmod.saw_them.author": "NanoAttack",
+
+  "enchantment.tutorialmod.lightning_striker": "Lightning Striker"
+
+}

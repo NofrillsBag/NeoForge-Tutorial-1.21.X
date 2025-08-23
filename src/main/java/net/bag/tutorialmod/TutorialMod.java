@@ -1,5 +1,16 @@
 package net.bag.tutorialmod;
 
+import net.bag.tutorialmod.block.ModBlocks;
+import net.bag.tutorialmod.component.ModDataComponents;
+import net.bag.tutorialmod.effect.ModEffects;
+import net.bag.tutorialmod.enchantment.ModEnchantmentEffects;
+import net.bag.tutorialmod.enchantment.ModEnchantments;
+import net.bag.tutorialmod.item.ModCreativeModeTabs;
+import net.bag.tutorialmod.item.ModItems;
+import net.bag.tutorialmod.potion.ModPotions;
+import net.bag.tutorialmod.sound.ModSounds;
+import net.bag.tutorialmod.util.ModItemProperties;
+import net.minecraft.world.item.CreativeModeTabs;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -27,12 +38,24 @@ public class TutorialMod {
     // FML will recognize some parameter types like IEventBus or ModContainer and pass them in automatically.
     public TutorialMod(IEventBus modEventBus, ModContainer modContainer) {
         // Register the commonSetup method for modloading
+
+
         modEventBus.addListener(this::commonSetup);
 
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (ExampleMod) to respond directly to events.
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
+
+        ModCreativeModeTabs.register(modEventBus);
+
+        ModItems.register(modEventBus);
+        ModPotions.register(modEventBus);
+        ModEffects.register(modEventBus);
+        ModBlocks.register(modEventBus);
+        ModDataComponents.register(modEventBus);
+        ModSounds.register(modEventBus);
+        ModEnchantmentEffects.register(modEventBus);
 
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
@@ -46,6 +69,17 @@ public class TutorialMod {
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
+        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+            event.accept(ModItems.BISMUTH);
+            event.accept(ModItems.RAW_BISMUTH);
+            event.accept(ModItems.CHISEL);
+        }
+        if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
+            event.accept(ModBlocks.BISMUTH_BLOCK);
+            event.accept(ModBlocks.BISMUTH_ORE);
+            event.accept(ModBlocks.BISMUTH_DEEPSLATE_ORE);
+        }
+
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
@@ -59,6 +93,7 @@ public class TutorialMod {
 
         @SubscribeEvent
         static void onClientSetup(FMLClientSetupEvent event) {
+            ModItemProperties.addCustomItemProperties();
         }
     }
 }

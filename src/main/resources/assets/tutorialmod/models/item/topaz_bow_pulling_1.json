@@ -1,0 +1,7 @@
+{
+  "parent": "tutorialmod:item/topaz_bow",
+
+  "textures": {
+    "layer0": "tutorialmod:item/topaz_bow_pulling_1"
+  }
+}

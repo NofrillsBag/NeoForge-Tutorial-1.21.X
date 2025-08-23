@@ -1,0 +1,7 @@
+{
+  "parent": "tutorialmod:item/bismuth_bow",
+
+  "textures": {
+    "layer0": "tutorialmod:item/bismuth_bow_pulling_1"
+  }
+}
